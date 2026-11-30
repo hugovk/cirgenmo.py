@@ -12,5 +12,5 @@ python3 cirgenmo.py > cirgenmo.md
 
 ## Output
 
-[cirgenmo.md](cirgenmo.md)
-[https://hugovk.dev/cirgenmo.py/](https://hugovk.dev/cirgenmo.py/)
+* [cirgenmo.md](cirgenmo.md)
+* [hugovk.dev/cirgenmo.py/cirgenmo](https://hugovk.dev/cirgenmo.py/cirgenmo)
